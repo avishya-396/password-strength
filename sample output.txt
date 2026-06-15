@@ -1,0 +1,14 @@
+Enter Password: admin
+
+Common password detected!
+
+Password Strength: Weak
+
+Suggested Password Example:
+Cyber@2026Secure!
+
+
+
+Enter Password: Cyber@2026Secure!
+
+Password Strength: Strong
